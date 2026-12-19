@@ -14,6 +14,3 @@ Model Comparison
 Tools Used
 1. Python: pandas, seaborn, matplotlib, scikit-learn
 2. Notebook: medical_appointment_noshow_analysis.ipynb
-
-1. Python: pandas, seaborn, matplotlib, scikit-learn
-2. Notebook: medical_appointment_noshow_analysis.ipynb
